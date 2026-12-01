@@ -12,7 +12,7 @@
 | Required | File |
 |---|---|
 | Code of the agents | [`.opencode/agent/`](.opencode/agent/) (three agents), [`.opencode/skills/`](.opencode/skills/), [`opencode.json`](opencode.json), [`AGENTS.md`](AGENTS.md); the code they wrote is in `src/` |
-| Error analysis | [`mistakes.md`](mistakes.md): 32 agent errors in 8 types, each with how I found it |
+| Error analysis | [`mistakes.md`](mistakes.md): 32 numbered problems (31 agent errors in 8 types, plus one design problem of mine), each with how I found it |
 | Reflection (one page) | [`reflection.md`](reflection.md); the long version is [`reports/run_comparison.md`](reports/run_comparison.md) |
 | Verification | section 5 below; evidence in [`reports/checks/`](reports/checks/) and [`results/checks/`](results/checks/) |
 | Prompts, word for word | [`reports/prompts.md`](reports/prompts.md) |
