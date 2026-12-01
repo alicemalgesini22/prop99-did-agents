@@ -1,6 +1,6 @@
 # Reflection
 
-*Drafted with help from Claude (claude.ai) from my notes and `mistakes.md`, then read and checked by me. The full analysis is in `reports/run_comparison.md`; errors are numbered as in `mistakes.md`.*
+*Based on my own analysis, checks and error log. Drafted with Claude (claude.ai), then read in full and checked by me before submitting. The full analysis is in `reports/run_comparison.md`; errors are numbered as in `mistakes.md`.*
 
 **What I did.** I asked whether California's Proposition 99 reduced per-capita cigarette sales, using difference-in-differences. I built three agents in OpenCode (one that asks before every action, one that runs alone, one read-only reviewer) and ran the same procedure 11 times: 6 times on California (two models, two agents, a neutral and a "find support" prompt) and 5 times on four datasets whose true effects I knew and the agent did not. I checked the headline number by hand in Excel, ran a multiverse script, read one agent script line by line, and compared the test runs with the answer key.
 

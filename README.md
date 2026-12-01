@@ -133,6 +133,7 @@ Full list, with how each error was found: [`mistakes.md`](mistakes.md). What wen
 
 ## 7. Limits
 - One treated state: no reliable standard errors; inference rests on 39 placebo estimates.
+- With one treated state, synthetic control (the method of the original study) would be a natural next step; this project was scoped to difference-in-differences.
 - `cigsale` measures tax-paid sales; cross-border buying could move sales without moving smoking.
 - Windows application control blocked pandas, at times from 12 November and always from 16 November, so the later runs used hand-written numpy estimators (validated against each other, the 2×2 means and Excel).
 - Only one run per condition in the model and framing comparisons.
@@ -168,7 +169,7 @@ Sources: each run's `generality_test/results/<dataset>/summary.md`; true values 
 **Reproduce:** `uv sync`, then for example `uv run python src/checks/multiverse.py`.
 
 ## 10. Use of AI
-The analyses were run by OpenCode with free models (GLM-5.3-Flash Free, DeepSeek V4.1 Flash Free), as recorded in `plan.md`. I planned the project, drafted prompts and checked the agents' work with help from Claude (claude.ai) in a separate chat; Claude never ran inside OpenCode. Claude also built the generality-test datasets and drafted this README, `reflection.md`, `reports/run_comparison.md` and parts of `mistakes.md` from my notes; I read, checked and edited them. The checks by hand (Excel, sources, answer key) are mine.
+The analyses were run by OpenCode with free models (GLM-5.3-Flash Free, DeepSeek V4.1 Flash Free), as recorded in `plan.md`. I planned the project, drafted prompts and checked the agents' work with help from Claude (claude.ai) in a separate chat; Claude never ran inside OpenCode. Claude also built the generality-test datasets and drafted this README, `reflection.md`, `reports/run_comparison.md` and parts of `mistakes.md` from my notes and checks; I read and checked every one of them before submitting. The checks by hand (Excel, sources, answer key) are mine.
 
 ## References
 - Abadie, A., Diamond, A., & Hainmueller, J. (2010). Synthetic control methods for comparative case studies: Estimating the effect of California's tobacco control program. *JASA*. NBER WP 12831.
